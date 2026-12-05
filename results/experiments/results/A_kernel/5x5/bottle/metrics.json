@@ -1,0 +1,138 @@
+{
+  "thresholds": {
+    "pixel": 0.06625568121671677,
+    "image": 0.09063317626714706,
+    "pixel_quantile": 0.995,
+    "image_quantile": 0.995
+  },
+  "image_level": {
+    "roc_auc": 0.6753968253968254,
+    "average_precision": 0.8934168819677957,
+    "precision": 1.0,
+    "recall": 0.4126984126984127,
+    "f1": 0.5842696629213483,
+    "confusion_matrix": [
+      [
+        20,
+        0
+      ],
+      [
+        37,
+        26
+      ]
+    ]
+  },
+  "pixel_level": {
+    "pixel_roc_auc": 0.7232783610765249,
+    "pixel_average_precision": 0.14994544338260835,
+    "iou": 0.047534887790367034,
+    "dice": 0.09075571294935186
+  },
+  "sample_count": 83,
+  "defect_categories": {
+    "broken_large": {
+      "sample_count": 20,
+      "image_level": {
+        "roc_auc": null,
+        "average_precision": null,
+        "precision": 1.0,
+        "recall": 0.45,
+        "f1": 0.6206896551724138,
+        "confusion_matrix": [
+          [
+            0,
+            0
+          ],
+          [
+            11,
+            9
+          ]
+        ]
+      },
+      "pixel_level": {
+        "pixel_roc_auc": 0.7267763720106456,
+        "pixel_average_precision": 0.2532355219428619,
+        "iou": 0.03314727677976111,
+        "dice": 0.06416757324875998
+      }
+    },
+    "broken_small": {
+      "sample_count": 22,
+      "image_level": {
+        "roc_auc": null,
+        "average_precision": null,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "confusion_matrix": [
+          [
+            0,
+            0
+          ],
+          [
+            11,
+            11
+          ]
+        ]
+      },
+      "pixel_level": {
+        "pixel_roc_auc": 0.8301436952252104,
+        "pixel_average_precision": 0.22233897206991374,
+        "iou": 0.10864187679540377,
+        "dice": 0.19599093101090437
+      }
+    },
+    "contamination": {
+      "sample_count": 21,
+      "image_level": {
+        "roc_auc": null,
+        "average_precision": null,
+        "precision": 1.0,
+        "recall": 0.2857142857142857,
+        "f1": 0.4444444444444444,
+        "confusion_matrix": [
+          [
+            0,
+            0
+          ],
+          [
+            15,
+            6
+          ]
+        ]
+      },
+      "pixel_level": {
+        "pixel_roc_auc": 0.7050115071809767,
+        "pixel_average_precision": 0.1770727916153504,
+        "iou": 0.044830879426979706,
+        "dice": 0.08581461423032685
+      }
+    },
+    "good": {
+      "sample_count": 20,
+      "image_level": {
+        "roc_auc": null,
+        "average_precision": null,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "confusion_matrix": [
+          [
+            20,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "pixel_level": {
+        "pixel_roc_auc": null,
+        "pixel_average_precision": null,
+        "iou": 0.0,
+        "dice": 0.0
+      }
+    }
+  }
+}

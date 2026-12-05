@@ -1,0 +1,41 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="ipykernel" />
+          <option value="ipython" />
+          <option value="matplotlib" />
+          <option value="pandas" />
+          <option value="pandas-stubs" />
+          <option value="scikit-learn" />
+          <option value="scipy-stubs" />
+          <option value="seaborn" />
+          <option value="numpy" />
+          <option value="speechrecognition" />
+          <option value="tensorflow" />
+          <option value="ultralytics" />
+          <option value="opencv-python" />
+          <option value="scikit-image" />
+          <option value="langchain-openai" />
+          <option value="open-clip-torch" />
+          <option value="faiss-cpu" />
+          <option value="pillow" />
+          <option value="python-dotenv" />
+          <option value="langchain" />
+          <option value="langgraph" />
+          <option value="langchain-nvidia-ai-endpoints" />
+          <option value="langchain-xai" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyStringConversionWithoutDunderMethodInspection" enabled="true" level="WEAK WARNING" enabled_by_default="true">
+      <option name="ignoredTypes">
+        <list>
+          <option value="types.NoneType" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>

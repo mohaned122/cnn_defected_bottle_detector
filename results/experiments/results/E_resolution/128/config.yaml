@@ -1,0 +1,33 @@
+data:
+  root: data/mvtec_ad
+  category: bottle
+  image_size:
+  - 128
+  - 128
+  validation_fraction: 0.1
+  workers: 0
+model:
+  channels:
+  - 32
+  - 64
+  - 128
+  kernel_size: 3
+  downsample: maxpool
+training:
+  seed: 42
+  batch_size: 8
+  epochs: 30
+  patience: 6
+  learning_rate: 0.001
+  weight_decay: 0.0
+  loss: mse
+  resume_from: null
+evaluation:
+  pixel_quantile: 0.995
+  image_quantile: 0.995
+  top_fraction: 0.01
+  gaussian_sigma: 0.0
+  max_reports: 12
+paths:
+  checkpoints: C:\Users\user\PycharmProjects\AI_powered_visual_defect_detector\results\experiments\checkpoints\E_resolution\128
+  results: C:\Users\user\PycharmProjects\AI_powered_visual_defect_detector\results\experiments\results\E_resolution\128

@@ -1,0 +1,10 @@
+2026-12-05 20:58:25,214 INFO epoch=1/5 train_loss=0.036378 val_loss=0.019087 best_val=0.019087
+2026-12-05 20:58:31,054 INFO epoch=2/5 train_loss=0.002731 val_loss=0.004589 best_val=0.004589
+2026-12-05 20:58:37,184 INFO epoch=3/5 train_loss=0.001207 val_loss=0.001143 best_val=0.001143
+2026-12-05 20:58:43,281 INFO epoch=4/5 train_loss=0.000928 val_loss=0.000828 best_val=0.000828
+2026-12-05 20:58:49,546 INFO epoch=5/5 train_loss=0.000802 val_loss=0.000765 best_val=0.000765
+2026-12-05 21:44:49,231 INFO epoch=1/5 train_loss=0.036378 val_loss=0.019087 best_val=0.019087
+2026-12-05 21:44:56,494 INFO epoch=2/5 train_loss=0.002731 val_loss=0.004589 best_val=0.004589
+2026-12-05 21:45:04,051 INFO epoch=3/5 train_loss=0.001207 val_loss=0.001143 best_val=0.001143
+2026-12-05 21:45:11,675 INFO epoch=4/5 train_loss=0.000928 val_loss=0.000828 best_val=0.000828
+2026-12-05 21:45:19,215 INFO epoch=5/5 train_loss=0.000802 val_loss=0.000765 best_val=0.000765

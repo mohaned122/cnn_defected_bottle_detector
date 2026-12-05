@@ -1,0 +1,6 @@
+{
+  "duration_seconds": 37.304772700001195,
+  "peak_gpu_memory_mb": 100.19287109375,
+  "epochs_completed": 5,
+  "best_validation_loss": 0.0007654147837976259
+}

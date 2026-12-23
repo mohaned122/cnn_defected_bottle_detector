@@ -1,5 +1,4 @@
 """Pixel-wise reconstruction error maps and image-level scores."""
-
 from __future__ import annotations
 
 import torch
